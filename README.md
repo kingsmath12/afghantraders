@@ -1,1 +1,1 @@
-# afghantraders
+afghantraders.github.io
